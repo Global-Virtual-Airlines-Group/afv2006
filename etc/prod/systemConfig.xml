@@ -576,6 +576,17 @@
 		<!-- This controls whose user ID the Scheduled Tasks will operate as -->
 		<tasks_by>AFV230</tasks_by>
 	</users>
+	
+	<!-- AI Analysis -->
+	<ai>
+		<pirep>
+			<enabled type="Boolean">false</enabled>
+			<checkride_only type="Boolean">true</checkride_only>
+		</pirep>
+		<summary>
+			<enabled type="Boolean">false</enabled>
+		</summary>
+	</ai>
 
 	<!-- ACARS Server Properties -->
 	<acars>
